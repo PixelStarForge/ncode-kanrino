@@ -1,0 +1,50 @@
+.kanrino-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 6px 10px;
+  background: #f5f7fa;
+  border: 1px solid #dce1e8;
+  border-radius: 4px;
+  font-size: 12px;
+  font-family: monospace, sans-serif;
+}
+
+.kanrino-label {
+  font-weight: 700;
+  color: #333;
+}
+
+.kanrino-link {
+  color: #1a64b7;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.kanrino-link:hover {
+  text-decoration: underline;
+}
+
+.kanrino-copy-btn {
+  margin-left: auto;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-family: sans-serif;
+  color: #222;
+  background: #fff;
+  border: 1px solid #b8c2cc;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.kanrino-copy-btn:hover {
+  background: #eef2f6;
+}
+
+.kanrino-copy-btn.copied {
+  color: #fff;
+  background: #2e8540;
+  border-color: #2e8540;
+}

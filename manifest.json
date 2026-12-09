@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Syosetu Kanrino Permalink",
+  "version": "1.0",
+  "description": "Displays and copies the permanent kanrino URL for each comment on Syosetu impression pages.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://novelcom.syosetu.com/impression/list/ncode/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
